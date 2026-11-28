@@ -17,8 +17,8 @@ Excel Formulas
 Charts and Dashboard
 ## Dashboard
 
-![Dashboard 1](Dashboard1.png)
+![Dashboard 1](04.1Dashboard.png)
 
-![Dashboard 2](Dashboard2.png)
+![Dashboard 2](04.2Dashboard.png)
 
-![Dashboard 3](Dashboard3.png)
+![Dashboard 3](04.3Dashboard.png).
