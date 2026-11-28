@@ -22,3 +22,20 @@ Charts and Dashboard
 ![Dashboard 2](04.2Dashboard.png)
 
 ![Dashboard 3](04.3Dashboard.png).
+##Pivot Tables
+
+![Pivot_Table_1](03Pivot_Table.png).
+
+![Pivot_Table_2](03.5Pivot_Table.png).
+
+
+## Data Cleaning And Analysis
+
+
+![Power Query](02Power_Query.png)
+
+![Raw Data](01Raw_Data.png)
+
+
+
+
