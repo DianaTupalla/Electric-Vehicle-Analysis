@@ -22,7 +22,7 @@ Charts and Dashboard
 ![Dashboard 2](04.2Dashboard.png)
 
 ![Dashboard 3](04.3Dashboard.png).
-##Pivot Tables
+## Pivot Tables
 
 ![Pivot_Table_1](03Pivot_Table.png).
 
