@@ -15,3 +15,10 @@ Power Query
 Pivot Tables
 Excel Formulas
 Charts and Dashboard
+## Dashboard
+
+![Dashboard 1](Dashboard1.png)
+
+![Dashboard 2](Dashboard2.png)
+
+![Dashboard 3](Dashboard3.png)
