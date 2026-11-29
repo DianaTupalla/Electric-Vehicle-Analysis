@@ -3,6 +3,8 @@ Excel analysis of electric vehicles using Power Query, PivotTables and Dashboard
 
 
 Electric Vehicle Analysis
+
+
 About the Project
 
 In this project, I worked with electric vehicle data using Excel. My goal was to clean the data, organize it, and create a dashboard to better understand the information.
